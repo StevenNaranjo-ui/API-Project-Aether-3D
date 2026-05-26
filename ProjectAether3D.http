@@ -1,0 +1,6 @@
+@ProjectAether3D_HostAddress = http://localhost:5124
+
+GET {{ProjectAether3D_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
